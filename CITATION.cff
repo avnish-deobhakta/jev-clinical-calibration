@@ -1,12 +1,32 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the study."
-title: "Do Calibrated-Probability Claims Hold Up in Clinical Diagnosis? A Pre-registered Evaluation of a Decision Model Against Frontier Language Models"
-authors:
-  - family-names: Deobhakta
-    given-names: Avnish
-    affiliation: "Icahn School of Medicine at Mount Sinai"
-date-released: 2026-09-28
+message: "If you use this code or data, please cite it as below."
+title: "jev-clinical-calibration: code, data and results for a pre-registered evaluation of a decision model against frontier language models in clinical diagnosis"
+version: 1.0.0
+date-released: 2026-10-04
 license: MIT
+repository-code: "https://github.com/avnish-deobhakta/jev-clinical-calibration"
+authors:
+  - given-names: Avnish
+    family-names: Deobhakta
+    affiliation: "New York Eye and Ear Infirmary of Mount Sinai; Icahn School of Medicine at Mount Sinai"
+  - given-names: Jonathan
+    family-names: Chang
+    affiliation: "University of Wisconsin-Madison"
+  - given-names: Royce W.S.
+    family-names: Chen
+    affiliation: "Edward S. Harkness Eye Institute, Columbia University Irving Medical Center"
+  - given-names: Sujai
+    family-names: Jaipalli
+    affiliation: "Icahn School of Medicine at Mount Sinai"
+  - given-names: Alexander
+    family-names: Pinhas
+    affiliation: "New York Eye and Ear Infirmary of Mount Sinai; Icahn School of Medicine at Mount Sinai"
+  - given-names: Tak Yee Tania
+    family-names: Tai
+    affiliation: "New York Eye and Ear Infirmary of Mount Sinai; Icahn School of Medicine at Mount Sinai"
+  - given-names: Richard B.
+    family-names: Rosen
+    affiliation: "New York Eye and Ear Infirmary of Mount Sinai; Icahn School of Medicine at Mount Sinai"
 identifiers:
   - type: url
     value: "https://osf.io/fpmg3"
