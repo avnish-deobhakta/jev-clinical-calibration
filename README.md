@@ -55,6 +55,23 @@ python plots.py ../../results/results.jsonl --outdir figures
 
 To rerun model calls, set `OPENROUTER_API_KEY` (Jev) and `ANTHROPIC_API_KEY` (Claude) and use `run.py`; see the notebooks for the exact commands. Model outputs vary between runs, and hosted models change over time, so new calls will not reproduce the stored outputs exactly.
 
+## Revision analyses (December 2026)
+
+Added after peer review; all post hoc. No registered result file was changed.
+
+- `code/v10/revision_analysis.py` (analysis only): DDXPlus input audit and reference-label analysis, zero and near-zero rates at matched precision, intervals with the ophthalmic set resampled by diagnosis pair, calibration binning sensitivity, log-loss, the registered Holm family, an escalation analysis from the urgency labels, and cost and time per call. `code/v9/` holds the version first run (its Holm family was wider than the registered one; see `code/v10/CHANGES.md`).
+- `code/v9/run_v9.py` and `results/results_v9.jsonl.gz` (310 new calls per model, 15 December 2026): "none of the listed diagnoses" and "not enough information" offered as separate options.
+- `results/revision/revision_summary.md`: every revision result.
+
+To reproduce (no API keys):
+
+```
+pip install numpy scipy
+python code/v10/revision_analysis.py --results results/results.jsonl.gz --data data --extra results/results_v9.jsonl.gz --out revision_out
+```
+
+The DDXPlus source check and severity column additionally need the DDXPlus release files (`--ddx-raw-dir`). Bootstrap intervals use a fixed seed.
+
 ## Disclosures
 
 The harness, analysis code and a first draft of the manuscript were written with assistance from Claude (Anthropic), a model family that is also a comparator in this study. The analysis plan was pre-registered before data collection, and every deviation is listed in the manuscript and in the version `CHANGES.md` files. The author is CEO of Avant Sciences, Inc., a medical device company with no financial relationship with TypeSafe AI, OpenRouter or Anthropic.

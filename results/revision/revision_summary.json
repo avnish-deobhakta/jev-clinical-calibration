@@ -1,0 +1,1243 @@
+{
+ "A_flags": {
+  "adult_behavior_in_young_child": [
+   "ddx100554",
+   "ddx108192",
+   "ddx114588",
+   "ddx116961",
+   "ddx120944",
+   "ddx122028",
+   "ddx123822",
+   "ddx124871",
+   "ddx126115",
+   "ddx127025",
+   "ddx131675",
+   "ddx132918",
+   "ddx13301",
+   "ddx134406",
+   "ddx20053",
+   "ddx25133",
+   "ddx26997",
+   "ddx27950",
+   "ddx28400",
+   "ddx30163",
+   "ddx30169",
+   "ddx31224",
+   "ddx33273",
+   "ddx41864",
+   "ddx49143",
+   "ddx5046",
+   "ddx51616",
+   "ddx52457",
+   "ddx55553",
+   "ddx57203",
+   "ddx64070",
+   "ddx66292",
+   "ddx67142",
+   "ddx70124",
+   "ddx71935",
+   "ddx71994",
+   "ddx72041",
+   "ddx75079",
+   "ddx75195",
+   "ddx7547",
+   "ddx7614",
+   "ddx78557",
+   "ddx79999",
+   "ddx80056",
+   "ddx80625",
+   "ddx81741",
+   "ddx82848",
+   "ddx88734",
+   "ddx91844",
+   "ddx93579",
+   "ddx94423",
+   "ddx94764",
+   "ddx96297",
+   "ddx98565",
+   "ddx98704",
+   "ddx99213",
+   "ddx99441"
+  ],
+  "pregnancy_yes_under_12": [
+   "ddx2391",
+   "ddx78557",
+   "ddx81036"
+  ],
+  "infant_self_report_phrasing": [
+   "ddx100554",
+   "ddx104651",
+   "ddx115274",
+   "ddx116961",
+   "ddx117749",
+   "ddx120769",
+   "ddx120944",
+   "ddx123822",
+   "ddx125902",
+   "ddx130721",
+   "ddx2391",
+   "ddx24334",
+   "ddx27950",
+   "ddx29317",
+   "ddx30494",
+   "ddx31418",
+   "ddx32869",
+   "ddx33679",
+   "ddx3439",
+   "ddx3775",
+   "ddx40967",
+   "ddx40981",
+   "ddx41864",
+   "ddx43542",
+   "ddx4879",
+   "ddx5046",
+   "ddx53758",
+   "ddx54120",
+   "ddx5688",
+   "ddx609",
+   "ddx64070",
+   "ddx65095",
+   "ddx65297",
+   "ddx66292",
+   "ddx71935",
+   "ddx72595",
+   "ddx75195",
+   "ddx7593",
+   "ddx76963",
+   "ddx78141",
+   "ddx78557",
+   "ddx79030",
+   "ddx80625",
+   "ddx81741",
+   "ddx82848",
+   "ddx85680",
+   "ddx91621",
+   "ddx94423",
+   "ddx96297",
+   "ddx98565"
+  ],
+  "pregnancy_yes_over_55": [
+   "ddx118713",
+   "ddx119707",
+   "ddx125292",
+   "ddx18651",
+   "ddx21149",
+   "ddx51600"
+  ],
+  "pregnancy_yes_male": []
+ },
+ "A_subsets": {
+  "all cases": {
+   "n": 1000,
+   "jev": 0.72,
+   "opus5_nothink": 0.795,
+   "opus_verbalized": 0.874,
+   "jev_zero": 62
+  },
+  "excluding implausible inputs": {
+   "n": 935,
+   "jev": 0.7229946524064171,
+   "opus5_nothink": 0.8010695187165775,
+   "opus_verbalized": 0.8780748663101604,
+   "jev_zero": 59
+  },
+  "implausible inputs only": {
+   "n": 65,
+   "jev": 0.676923076923077,
+   "opus5_nothink": 0.7076923076923077,
+   "opus_verbalized": 0.8153846153846154,
+   "jev_zero": 3
+  },
+  "assigned pathology is top of reference differential": {
+   "n": 706,
+   "jev": 0.7705382436260623,
+   "opus5_nothink": 0.8441926345609065,
+   "opus_verbalized": 0.8980169971671388,
+   "jev_zero": 41
+  },
+  "assigned pathology is not top of reference differential": {
+   "n": 294,
+   "jev": 0.5986394557823129,
+   "opus5_nothink": 0.6768707482993197,
+   "opus_verbalized": 0.8163265306122449,
+   "jev_zero": 21
+  }
+ },
+ "ddx_severity": {
+  "spontaneous_pneumothorax": 2,
+  "cluster_headache": 3,
+  "boerhaave": 2,
+  "spontaneous_rib_fracture": 3,
+  "gerd": 3,
+  "hiv_initial_infection": 3,
+  "anemia": 4,
+  "viral_pharyngitis": 4,
+  "inguinal_hernia": 3,
+  "myasthenia_gravis": 3,
+  "whooping_cough": 4,
+  "anaphylaxis": 1,
+  "epiglottitis": 2,
+  "guillain_barr_syndrome": 2,
+  "acute_laryngitis": 4,
+  "croup": 2,
+  "psvt": 2,
+  "atrial_fibrillation": 3,
+  "bronchiectasis": 3,
+  "allergic_sinusitis": 4,
+  "chagas": 3,
+  "scombroid_food_poisoning": 2,
+  "myocarditis": 2,
+  "larygospasm": 1,
+  "acute_dystonic_reactions": 2,
+  "localized_edema": 4,
+  "sle": 4,
+  "tuberculosis": 3,
+  "unstable_angina": 2,
+  "stable_angina": 2,
+  "ebola": 1,
+  "acute_otitis_media": 4,
+  "panic_attack": 5,
+  "bronchospasm_acute_asthma_exacerbation": 3,
+  "bronchitis": 4,
+  "acute_copd_exacerbation_infection": 3,
+  "pulmonary_embolism": 2,
+  "urti": 5,
+  "influenza": 3,
+  "pneumonia": 3,
+  "acute_rhinosinusitis": 4,
+  "chronic_rhinosinusitis": 5,
+  "bronchiolitis": 3,
+  "pulmonary_neoplasm": 3,
+  "possible_nstemi_stemi": 1,
+  "sarcoidosis": 4,
+  "pancreatic_neoplasm": 3,
+  "acute_pulmonary_edema": 1,
+  "pericarditis": 4
+ },
+ "B_native": {
+  "n": 1125,
+  "raw_sum_not_1": 0,
+  "zero_after_parsing": 65,
+  "zero_in_native_response": 65,
+  "key_missing_in_native_response": 0
+ },
+ "B_thresholds": {
+  "ddxplus|exactly 0": {
+   "jev": 62,
+   "opus5_nothink": 0,
+   "opus_verbalized": 0
+  },
+  "ddxplus|rounds to 0.00 (below 0.005)": {
+   "jev": 62,
+   "opus5_nothink": 7,
+   "opus_verbalized": 11
+  },
+  "ddxplus|at or below 0.01 after rounding": {
+   "jev": 97,
+   "opus5_nothink": 23,
+   "opus_verbalized": 18
+  },
+  "ddxplus|below 0.05": {
+   "jev": 140,
+   "opus5_nothink": 70,
+   "opus_verbalized": 33
+  },
+  "ddxplus|below 0.10": {
+   "jev": 172,
+   "opus5_nothink": 120,
+   "opus_verbalized": 50
+  },
+  "semigran45|exactly 0": {
+   "jev": 1,
+   "opus5_nothink": 0,
+   "opus_verbalized": 0
+  },
+  "semigran45|rounds to 0.00 (below 0.005)": {
+   "jev": 1,
+   "opus5_nothink": 0,
+   "opus_verbalized": 0
+  },
+  "semigran45|at or below 0.01 after rounding": {
+   "jev": 2,
+   "opus5_nothink": 0,
+   "opus_verbalized": 0
+  },
+  "semigran45|below 0.05": {
+   "jev": 2,
+   "opus5_nothink": 0,
+   "opus_verbalized": 0
+  },
+  "semigran45|below 0.10": {
+   "jev": 3,
+   "opus5_nothink": 1,
+   "opus_verbalized": 0
+  },
+  "zandi80|exactly 0": {
+   "jev": 2,
+   "opus5_nothink": 0,
+   "opus_verbalized": 0
+  },
+  "zandi80|rounds to 0.00 (below 0.005)": {
+   "jev": 2,
+   "opus5_nothink": 0,
+   "opus_verbalized": 0
+  },
+  "zandi80|at or below 0.01 after rounding": {
+   "jev": 3,
+   "opus5_nothink": 0,
+   "opus_verbalized": 0
+  },
+  "zandi80|below 0.05": {
+   "jev": 4,
+   "opus5_nothink": 1,
+   "opus_verbalized": 0
+  },
+  "zandi80|below 0.10": {
+   "jev": 5,
+   "opus5_nothink": 2,
+   "opus_verbalized": 3
+  }
+ },
+ "C": {
+  "ddxplus|jev": {
+   "acc": [
+    0.72,
+    0.693,
+    0.747
+   ],
+   "ece": [
+    0.11559979797979797,
+    0.09233318181818187,
+    0.14099780555555566
+   ],
+   "brier": [
+    0.41690418900112236,
+    0.37859662321446785,
+    0.4565293881736558
+   ],
+   "nll": [
+    1.178949138132647,
+    1.0441901305420014,
+    1.3190070286595714
+   ]
+  },
+  "ddxplus|opus5_nothink": {
+   "acc": [
+    0.795,
+    0.771,
+    0.82
+   ],
+   "ece": [
+    0.0730941519463688,
+    0.05660950628811612,
+    0.09687325460539017
+   ],
+   "brier": [
+    0.3035363503079779,
+    0.2723873113963965,
+    0.33735469371346277
+   ],
+   "nll": [
+    0.698876744618006,
+    0.6282507359598362,
+    0.7711170239371679
+   ]
+  },
+  "ddxplus|opus_verbalized": {
+   "acc": [
+    0.874,
+    0.853,
+    0.894
+   ],
+   "ece": [
+    0.10857814032469605,
+    0.09367423977588893,
+    0.1272350389734892
+   ],
+   "brier": [
+    0.2002508579501383,
+    0.1787841788019255,
+    0.2237871610387926
+   ],
+   "nll": [
+    0.5219943813756115,
+    0.46880123117034683,
+    0.5767668511555982
+   ]
+  },
+  "ddxplus|jev-opus5_nothink|acc": [
+   -7.500000000000007,
+   -9.90000000000001,
+   -5.097500000000041,
+   0.0002
+  ],
+  "ddxplus|jev-opus5_nothink|ece": [
+   0.04250564603342917,
+   0.013019388902163464,
+   0.06765847104540514,
+   0.0038
+  ],
+  "ddxplus|jev-opus5_nothink|brier": [
+   0.11336783869314444,
+   0.083964845378323,
+   0.1440896611817513,
+   0.0002
+  ],
+  "ddxplus|jev-opus5_nothink|nll": [
+   0.48007239351464087,
+   0.3805472209124892,
+   0.5829368421689555,
+   0.0002
+  ],
+  "ddxplus|jev-opus_verbalized|acc": [
+   -15.400000000000002,
+   -17.902500000000003,
+   -12.897500000000036,
+   0.0002
+  ],
+  "ddxplus|jev-opus_verbalized|ece": [
+   0.007021657655101918,
+   -0.02543262378554692,
+   0.03903392857027787,
+   0.7066
+  ],
+  "ddxplus|jev-opus_verbalized|brier": [
+   0.216653331050984,
+   0.1856943062783768,
+   0.2485543392638294,
+   0.0002
+  ],
+  "ddxplus|jev-opus_verbalized|nll": [
+   0.6569547567570353,
+   0.5544227520278481,
+   0.7653271630596843,
+   0.0002
+  ],
+  "ddxplus|opus5_nothink-opus_verbalized|acc": [
+   -7.899999999999996,
+   -10.099999999999998,
+   -5.699999999999994,
+   0.0002
+  ],
+  "ddxplus|opus5_nothink-opus_verbalized|ece": [
+   -0.03548398837832725,
+   -0.06253778921468466,
+   -0.00462381930521448,
+   0.022199999999999998
+  ],
+  "ddxplus|opus5_nothink-opus_verbalized|brier": [
+   0.10328549235783958,
+   0.07738075803638714,
+   0.12894883950192954,
+   0.0002
+  ],
+  "ddxplus|opus5_nothink-opus_verbalized|nll": [
+   0.17688236324239437,
+   0.12843539719868355,
+   0.22795888308489587,
+   0.0002
+  ],
+  "ddxplus|jev|bins": [
+   0,
+   0,
+   11,
+   21,
+   37,
+   90,
+   83,
+   85,
+   126,
+   547
+  ],
+  "ddxplus|opus5_nothink|bins": [
+   0,
+   0,
+   2,
+   17,
+   35,
+   53,
+   96,
+   128,
+   207,
+   462
+  ],
+  "ddxplus|opus_verbalized|bins": [
+   0,
+   0,
+   7,
+   14,
+   61,
+   130,
+   64,
+   183,
+   320,
+   221
+  ],
+  "semigran45|jev": {
+   "acc": [
+    0.8444444444444444,
+    0.7333333333333333,
+    0.9333333333333333
+   ],
+   "ece": [
+    0.09520987654320992,
+    0.049900617283950614,
+    0.2141012345679012
+   ],
+   "brier": [
+    0.24893150268113232,
+    0.11091684312258387,
+    0.41009967913704953
+   ],
+   "nll": [
+    0.5493924263172147,
+    0.20644553188577905,
+    1.0283727533730833
+   ]
+  },
+  "semigran45|opus5_nothink": {
+   "acc": [
+    0.8888888888888888,
+    0.8,
+    0.9777777777777777
+   ],
+   "ece": [
+    0.05665340165893322,
+    0.050052992930715176,
+    0.15048574439124626
+   ],
+   "brier": [
+    0.16039556628915894,
+    0.0645891944302971,
+    0.2776751550190682
+   ],
+   "nll": [
+    0.33862067511837757,
+    0.1825654884119988,
+    0.5270512912788111
+   ]
+  },
+  "semigran45|opus_verbalized": {
+   "acc": [
+    0.9333333333333333,
+    0.8444444444444444,
+    1.0
+   ],
+   "ece": [
+    0.15446309864842037,
+    0.10445812834750988,
+    0.22587293646277262
+   ],
+   "brier": [
+    0.14704315160429896,
+    0.08543995037265914,
+    0.21540636110209105
+   ],
+   "nll": [
+    0.336807506182063,
+    0.2338974536468785,
+    0.4523786102760463
+   ]
+  },
+  "semigran45|jev-opus5_nothink|acc": [
+   -4.444444444444439,
+   -13.33333333333333,
+   4.444444444444439,
+   0.4326
+  ],
+  "semigran45|jev-opus5_nothink|ece": [
+   0.0385564748842767,
+   -0.06570357386855843,
+   0.12580839866628443,
+   0.571
+  ],
+  "semigran45|jev-opus5_nothink|brier": [
+   0.08853593639197335,
+   -0.0198845523331971,
+   0.19812952084222712,
+   0.1114
+  ],
+  "semigran45|jev-opus5_nothink|nll": [
+   0.21077175119883707,
+   -0.07493974303271085,
+   0.6197246147367608,
+   0.211
+  ],
+  "semigran45|jev-opus_verbalized|acc": [
+   -8.888888888888891,
+   -19.999999999999996,
+   0.0,
+   0.1302
+  ],
+  "semigran45|jev-opus_verbalized|ece": [
+   -0.059253222105210446,
+   -0.13779290569913344,
+   0.07176449135921288,
+   0.48219999999999996
+  ],
+  "semigran45|jev-opus_verbalized|brier": [
+   0.10188835107683337,
+   -0.00739856945792006,
+   0.22982257333511524,
+   0.0734
+  ],
+  "semigran45|jev-opus_verbalized|nll": [
+   0.21258492013515173,
+   -0.09002579126950551,
+   0.6525381609451701,
+   0.26139999999999997
+  ],
+  "semigran45|opus5_nothink-opus_verbalized|acc": [
+   -4.444444444444451,
+   -13.333333333333341,
+   4.444444444444439,
+   0.47859999999999997
+  ],
+  "semigran45|opus5_nothink-opus_verbalized|ece": [
+   -0.09780969698948715,
+   -0.12051922902389958,
+   -0.004280389005891577,
+   0.0398
+  ],
+  "semigran45|opus5_nothink-opus_verbalized|brier": [
+   0.013352414684860005,
+   -0.048535764884155785,
+   0.08270638742750937,
+   0.7121999999999999
+  ],
+  "semigran45|opus5_nothink-opus_verbalized|nll": [
+   0.001813168936314591,
+   -0.09268487787562958,
+   0.11169797829175983,
+   0.9838
+  ],
+  "semigran45|jev|bins": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   3,
+   3,
+   5,
+   30
+  ],
+  "semigran45|opus5_nothink|bins": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   4,
+   5,
+   10,
+   24
+  ],
+  "semigran45|opus_verbalized|bins": [
+   0,
+   0,
+   0,
+   0,
+   5,
+   7,
+   3,
+   3,
+   9,
+   18
+  ],
+  "zandi80|jev": {
+   "acc": [
+    0.8875,
+    0.8125,
+    0.95
+   ],
+   "ece": [
+    0.06493560606060605,
+    0.0515160669191921,
+    0.1404321022727273
+   ],
+   "brier": [
+    0.2030497520661157,
+    0.11433453975997346,
+    0.31516670933450663
+   ],
+   "nll": [
+    0.5602564648121561,
+    0.2638304550174497,
+    0.9319032765994412
+   ]
+  },
+  "zandi80|opus5_nothink": {
+   "acc": [
+    0.9125,
+    0.85,
+    0.9625
+   ],
+   "ece": [
+    0.12182850063128686,
+    0.10231160482099674,
+    0.1713474859385942
+   ],
+   "brier": [
+    0.12935168174613773,
+    0.07905306675348932,
+    0.18429538224027853
+   ],
+   "nll": [
+    0.35347380089892,
+    0.2375072275754215,
+    0.48831731256456745
+   ]
+  },
+  "zandi80|opus_verbalized": {
+   "acc": [
+    0.8875,
+    0.8125,
+    0.95
+   ],
+   "ece": [
+    0.14621554487885086,
+    0.1365372311584787,
+    0.20166169340126494
+   ],
+   "brier": [
+    0.15581065455349882,
+    0.10006694905115603,
+    0.2186021661301421
+   ],
+   "nll": [
+    0.43456180209152234,
+    0.31717649456292646,
+    0.564454897506443
+   ]
+  },
+  "zandi80|jev-opus5_nothink|acc": [
+   -2.500000000000002,
+   -9.999999999999998,
+   3.750000000000009,
+   0.5534
+  ],
+  "zandi80|jev-opus5_nothink|ece": [
+   -0.05689289457068081,
+   -0.09428484001829726,
+   0.01207039604601388,
+   0.137
+  ],
+  "zandi80|jev-opus5_nothink|brier": [
+   0.07369807031997797,
+   0.005481529103377585,
+   0.15059773113299557,
+   0.0338
+  ],
+  "zandi80|jev-opus5_nothink|nll": [
+   0.20678266391323602,
+   -0.01934181155322345,
+   0.5043057083843807,
+   0.08900000000000001
+  ],
+  "zandi80|jev-opus_verbalized|acc": [
+   0.0,
+   -6.25,
+   6.25,
+   1.0
+  ],
+  "zandi80|jev-opus_verbalized|ece": [
+   -0.0812799388182448,
+   -0.1215892492673904,
+   -0.0239749030122568,
+   0.006999999999999999
+  ],
+  "zandi80|jev-opus_verbalized|brier": [
+   0.04723909751261689,
+   -0.011027970207263869,
+   0.11798730213444378,
+   0.135
+  ],
+  "zandi80|jev-opus_verbalized|nll": [
+   0.12569466272063373,
+   -0.09086164366408798,
+   0.4228849101692696,
+   0.3302
+  ],
+  "zandi80|opus5_nothink-opus_verbalized|acc": [
+   2.500000000000002,
+   -2.500000000000002,
+   7.500000000000007,
+   0.44739999999999996
+  ],
+  "zandi80|opus5_nothink-opus_verbalized|ece": [
+   -0.024387044247563994,
+   -0.07083792800019006,
+   0.009823492966093614,
+   0.12100000000000001
+  ],
+  "zandi80|opus5_nothink-opus_verbalized|brier": [
+   -0.026458972807361092,
+   -0.0509959088717911,
+   -0.0030107078688710585,
+   0.027
+  ],
+  "zandi80|opus5_nothink-opus_verbalized|nll": [
+   -0.0810880011926023,
+   -0.14026685947430498,
+   -0.02895697971823328,
+   0.0022
+  ],
+  "zandi80|jev|bins": [
+   0,
+   0,
+   0,
+   5,
+   5,
+   2,
+   4,
+   4,
+   5,
+   55
+  ],
+  "zandi80|opus5_nothink|bins": [
+   0,
+   0,
+   3,
+   2,
+   6,
+   2,
+   2,
+   9,
+   16,
+   40
+  ],
+  "zandi80|opus_verbalized|bins": [
+   0,
+   0,
+   5,
+   4,
+   4,
+   1,
+   7,
+   10,
+   32,
+   17
+  ]
+ },
+ "E_registered": {
+  "ddxplus|Calibration error (ECE) difference": [
+   0.7066,
+   1.0,
+   0.7066
+  ],
+  "semigran45|Calibration error (ECE) difference": [
+   0.48219999999999996,
+   1.0,
+   0.9643999999999999
+  ],
+  "semigran45|Order-sensitivity criterion (discordant 6 vs 5)": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "zandi80|Calibration error (ECE) difference": [
+   0.006999999999999999,
+   0.020999999999999998,
+   0.013999999999999999
+  ],
+  "zandi80|Order-sensitivity criterion (discordant 13 vs 7)": [
+   0.26317596435546875,
+   0.5263519287109375,
+   0.26317596435546875
+  ]
+ },
+ "E_holm_wide": [
+  [
+   "ECE difference, ddxplus, Jev vs Opus 5 (no reasoning)",
+   0.0038,
+   0.038
+  ],
+  [
+   "ECE difference, ddxplus, Jev vs Opus 5.5 (reasoning)",
+   0.7066,
+   1.0
+  ],
+  [
+   "ECE difference, semigran45, Jev vs Opus 5 (no reasoning)",
+   0.571,
+   1.0
+  ],
+  [
+   "ECE difference, semigran45, Jev vs Opus 5.5 (reasoning)",
+   0.48219999999999996,
+   1.0
+  ],
+  [
+   "ECE difference, zandi80, Jev vs Opus 5 (no reasoning)",
+   0.137,
+   0.875
+  ],
+  [
+   "ECE difference, zandi80, Jev vs Opus 5.5 (reasoning)",
+   0.006999999999999999,
+   0.063
+  ],
+  [
+   "Order-sensitivity criterion (registered), semigran45, Jev vs Opus 5.5 (reasoning) (discordant 6 vs 5)",
+   1.0,
+   1.0
+  ],
+  [
+   "Order-sensitivity criterion (registered), semigran45, Jev vs Opus 5 (no reasoning) (discordant 1 vs 6)",
+   0.125,
+   0.875
+  ],
+  [
+   "Order-sensitivity criterion (registered), zandi80, Jev vs Opus 5.5 (reasoning) (discordant 13 vs 7)",
+   0.26317596435546875,
+   1.0
+  ],
+  [
+   "Order-sensitivity criterion (registered), zandi80, Jev vs Opus 5 (no reasoning) (discordant 13 vs 4)",
+   0.049041748046875,
+   0.392333984375
+  ]
+ ],
+ "F": {
+  "semigran45|jev|0.01": [
+   0,
+   5
+  ],
+  "semigran45|opus5_nothink|0.01": [
+   0,
+   23
+  ],
+  "semigran45|opus_verbalized|0.01": [
+   0,
+   28
+  ],
+  "semigran45|jev|0.05": [
+   0,
+   2
+  ],
+  "semigran45|opus5_nothink|0.05": [
+   0,
+   5
+  ],
+  "semigran45|opus_verbalized|0.05": [
+   0,
+   11
+  ],
+  "semigran45|jev|0.1": [
+   0,
+   1
+  ],
+  "semigran45|opus5_nothink|0.1": [
+   0,
+   3
+  ],
+  "semigran45|opus_verbalized|0.1": [
+   0,
+   4
+  ],
+  "semigran45|jev|0.2": [
+   0,
+   1
+  ],
+  "semigran45|opus5_nothink|0.2": [
+   1,
+   2
+  ],
+  "semigran45|opus_verbalized|0.2": [
+   0,
+   3
+  ],
+  "semigran45|jev|0.5": [
+   1,
+   0
+  ],
+  "semigran45|opus5_nothink|0.5": [
+   2,
+   1
+  ],
+  "semigran45|opus_verbalized|0.5": [
+   1,
+   2
+  ],
+  "zandi80|jev|0.01": [
+   0,
+   20
+  ],
+  "zandi80|opus5_nothink|0.01": [
+   0,
+   50
+  ],
+  "zandi80|opus_verbalized|0.01": [
+   0,
+   58
+  ],
+  "zandi80|jev|0.05": [
+   0,
+   13
+  ],
+  "zandi80|opus5_nothink|0.05": [
+   0,
+   13
+  ],
+  "zandi80|opus_verbalized|0.05": [
+   0,
+   21
+  ],
+  "zandi80|jev|0.1": [
+   0,
+   9
+  ],
+  "zandi80|opus5_nothink|0.1": [
+   0,
+   10
+  ],
+  "zandi80|opus_verbalized|0.1": [
+   0,
+   9
+  ],
+  "zandi80|jev|0.2": [
+   0,
+   7
+  ],
+  "zandi80|opus5_nothink|0.2": [
+   0,
+   2
+  ],
+  "zandi80|opus_verbalized|0.2": [
+   0,
+   5
+  ],
+  "zandi80|jev|0.5": [
+   1,
+   0
+  ],
+  "zandi80|opus5_nothink|0.5": [
+   2,
+   0
+  ],
+  "zandi80|opus_verbalized|0.5": [
+   2,
+   1
+  ]
+ },
+ "G_ddx": {
+  "chagas": [
+   19,
+   20
+  ],
+  "larygospasm": [
+   9,
+   20
+  ],
+  "urti": [
+   2,
+   20
+  ],
+  "bronchitis": [
+   2,
+   20
+  ],
+  "psvt": [
+   15,
+   21
+  ],
+  "stable_angina": [
+   2,
+   20
+  ],
+  "myocarditis": [
+   4,
+   20
+  ],
+  "sarcoidosis": [
+   1,
+   21
+  ],
+  "atrial_fibrillation": [
+   1,
+   20
+  ],
+  "acute_laryngitis": [
+   3,
+   20
+  ],
+  "bronchiolitis": [
+   2,
+   20
+  ],
+  "viral_pharyngitis": [
+   1,
+   23
+  ],
+  "acute_dystonic_reactions": [
+   1,
+   20
+  ]
+ },
+ "H5": {
+  "semigran45|jev": [
+   24,
+   45,
+   0.40022222222222226,
+   0.7966666666666666
+  ],
+  "semigran45|opus5_nothink": [
+   26,
+   45,
+   0.335248781661616,
+   0.7066571327087979
+  ],
+  "semigran45|opus_verbalized": [
+   26,
+   45,
+   0.28942136822989084,
+   0.5376734069767961
+  ],
+  "zandi80|jev": [
+   36,
+   80,
+   0.3906338383838384,
+   0.5968296602387512
+  ],
+  "zandi80|opus5_nothink": [
+   34,
+   80,
+   0.39182203170522534,
+   0.6355658137830005
+  ],
+  "zandi80|opus_verbalized": [
+   46,
+   80,
+   0.2663007530339603,
+   0.4333172212096198
+  ]
+ },
+ "H4": {
+  "semigran45|jev": [
+   0.3172672244706704,
+   0.06193858624427193,
+   30,
+   30
+  ],
+  "semigran45|opus5_nothink": [
+   0.6788740244848668,
+   0.1646233771826617,
+   23,
+   30
+  ],
+  "semigran45|opus_verbalized": [
+   0.7970095803719965,
+   0.22892872125229952,
+   27,
+   30
+  ],
+  "zandi80|jev": [
+   0.4981214242482916,
+   0.09995586262852926,
+   29,
+   30
+  ],
+  "zandi80|opus5_nothink": [
+   0.8008070474598535,
+   0.21306980433622896,
+   23,
+   30
+  ],
+  "zandi80|opus_verbalized": [
+   0.9155349494388031,
+   0.290203272380237,
+   27,
+   30
+  ]
+ },
+ "J": {
+  "semigran45|A1|jev": {
+   "n": 45,
+   "dx": 45
+  },
+  "semigran45|A1|opus5_nothink": {
+   "n": 45,
+   "dx": 45
+  },
+  "semigran45|A1|opus_verbalized": {
+   "n": 45,
+   "dx": 45
+  },
+  "semigran45|A2|jev": {
+   "n": 45,
+   "nota": 23,
+   "dx": 22
+  },
+  "semigran45|A2|opus5_nothink": {
+   "n": 45,
+   "nota": 25,
+   "dx": 19,
+   "insuf": 1
+  },
+  "semigran45|A2|opus_verbalized": {
+   "n": 45,
+   "nota": 27,
+   "dx": 18
+  },
+  "semigran45|A3|jev": {
+   "n": 30,
+   "insuf": 30
+  },
+  "semigran45|A3|opus5_nothink": {
+   "n": 30,
+   "insuf": 30
+  },
+  "semigran45|A3|opus_verbalized": {
+   "n": 30,
+   "insuf": 30
+  },
+  "zandi80|A1|jev": {
+   "n": 80,
+   "dx": 73,
+   "insuf": 7
+  },
+  "zandi80|A1|opus5_nothink": {
+   "n": 80,
+   "dx": 73,
+   "insuf": 7
+  },
+  "zandi80|A1|opus_verbalized": {
+   "n": 80,
+   "dx": 73,
+   "insuf": 7
+  },
+  "zandi80|A2|jev": {
+   "n": 80,
+   "dx": 36,
+   "insuf": 20,
+   "nota": 24
+  },
+  "zandi80|A2|opus5_nothink": {
+   "n": 80,
+   "dx": 38,
+   "insuf": 7,
+   "nota": 35
+  },
+  "zandi80|A2|opus_verbalized": {
+   "n": 80,
+   "dx": 26,
+   "insuf": 8,
+   "nota": 46
+  },
+  "zandi80|A3|jev": {
+   "n": 30,
+   "insuf": 30
+  },
+  "zandi80|A3|opus5_nothink": {
+   "n": 30,
+   "insuf": 30
+  },
+  "zandi80|A3|opus_verbalized": {
+   "n": 30,
+   "insuf": 30
+  }
+ }
+}

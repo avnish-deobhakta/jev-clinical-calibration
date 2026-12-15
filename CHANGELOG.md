@@ -15,3 +15,9 @@ Layout: notebooks/ holds one notebook per version; code/<version>/ holds that ve
 
 ## v1 (2026-09-26)
 - Initial harness. Pilot confirmed the Jev response format (typesafe/jev-1.13-20260917) and Opus verbalized parsing on one toy case.
+
+## v10 (2026-12-15)
+- Analysis only. Holm family in the revision analysis corrected to the registered one (three primary comparisons, per case set, against Opus 5.5); the ten-test family of v9 kept as a sensitivity analysis.
+
+## v9 (2026-12-15)
+- Post hoc, after peer review (JMIR Medical Informatics ms#114042). revision_analysis.py: reanalysis of the stored results. run_v9.py: 310 new calls per model offering "none of the listed diagnoses" and "not enough information" as separate options (results_v9.jsonl); the registered results.jsonl is unchanged.

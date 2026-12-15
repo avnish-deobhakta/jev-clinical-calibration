@@ -1,0 +1,6 @@
+# v9 changes (2026-12-15)
+
+Added after peer review at JMIR Medical Informatics (ms#114042). Everything here is post hoc and is labeled so in the manuscript. Uses clients.py from code/v5/ unchanged; earlier version folders are untouched.
+
+- revision_analysis.py (analysis only, no model calls): DDXPlus input audit and reference-label analysis; exact-zero and near-zero rates at matched precision, with a check that zeros are in the provider's native response; accuracy, ECE, Brier and log-loss with bootstrap intervals, the ophthalmic set resampled by diagnosis pair; ECE bin counts and alternative binning; log-loss smoothing sensitivity; Holm-adjusted primary family; escalation analysis from the urgency labels; breakdown of zero-probability cases; denominators and entropy for the absent-diagnosis and uninformative-input conditions; cost, tokens and time per call.
+- run_v9.py (new model calls, written to results_v9.jsonl): offers "none of the listed diagnoses" and "not enough information" as two separate options on informative cases (full list; reference diagnosis removed) and on the 30 uninformative inputs, Semigran and ophthalmic sets. Stops if the provider resolves a different model version than the study used.
