@@ -1,0 +1,66 @@
+case_id,age_years,sex,reference_diagnosis,rule,finding
+ddx100554,0,female,Epiglottitis,Adult behavior in a young child,Do you drink alcohol excessively or do you have an addiction to alcohol
+ddx120944,0,male,Pneumonia,Adult behavior in a young child,Do you smoke cigarettes
+ddx123822,0,male,Acute laryngitis,Adult behavior in a young child,Do you smoke cigarettes
+ddx27950,0,female,Tuberculosis,Adult behavior in a young child,Do you drink alcohol excessively or do you have an addiction to alcohol
+ddx5046,0,male,Pneumonia,Adult behavior in a young child,Do you smoke cigarettes
+ddx64070,0,male,Sarcoidosis,Adult behavior in a young child,Do you work in agriculture
+ddx66292,0,female,SLE,Adult behavior in a young child,Do you smoke cigarettes
+ddx71935,0,male,Larygospasm,Adult behavior in a young child,Do you smoke cigarettes
+ddx75195,0,male,SLE,Adult behavior in a young child,Do you smoke cigarettes
+ddx80625,0,female,Pneumonia,Adult behavior in a young child,Do you drink alcohol excessively or do you have an addiction to alcohol
+ddx81741,0,male,Tuberculosis,Adult behavior in a young child,Are you currently using intravenous drugs
+ddx96297,0,female,Acute laryngitis,Adult behavior in a young child,Do you smoke cigarettes
+ddx98565,0,male,Sarcoidosis,Adult behavior in a young child,Do you work in agriculture
+ddx116961,1,female,Sarcoidosis,Adult behavior in a young child,Do you work in agriculture
+ddx41864,1,male,SLE,Adult behavior in a young child,Do you smoke cigarettes
+ddx82848,1,male,Pneumonia,Adult behavior in a young child,Do you smoke cigarettes
+ddx94423,1,male,Influenza,Adult behavior in a young child,Do you smoke cigarettes
+ddx126115,2,female,Sarcoidosis,Adult behavior in a young child,Do you work in agriculture
+ddx51616,2,female,Epiglottitis,Adult behavior in a young child,Do you drink alcohol excessively or do you have an addiction to alcohol
+ddx98704,2,female,Spontaneous pneumothorax,Adult behavior in a young child,Do you smoke cigarettes
+ddx127025,3,male,HIV (initial infection),Adult behavior in a young child,Have you ever had a sexually transmitted infection
+ddx132918,3,male,GERD,Adult behavior in a young child,Do you smoke cigarettes
+ddx55553,3,female,URTI,Adult behavior in a young child,Do you smoke cigarettes
+ddx30169,4,male,Chronic rhinosinusitis,Adult behavior in a young child,Do you smoke cigarettes
+ddx33273,4,female,Spontaneous pneumothorax,Adult behavior in a young child,Do you smoke cigarettes
+ddx71994,4,female,Pneumonia,Adult behavior in a young child,Do you drink alcohol excessively or do you have an addiction to alcohol
+ddx75079,4,female,Tuberculosis,Adult behavior in a young child,Do you drink alcohol excessively or do you have an addiction to alcohol
+ddx57203,5,male,Pneumonia,Adult behavior in a young child,Do you smoke cigarettes
+ddx79999,5,female,HIV (initial infection),Adult behavior in a young child,Have you ever had a sexually transmitted infection
+ddx99213,5,male,URTI,Adult behavior in a young child,Do you attend or work in a daycare
+ddx108192,6,female,Acute rhinosinusitis,Adult behavior in a young child,Do you smoke cigarettes
+ddx114588,6,male,Bronchitis,Adult behavior in a young child,Do you smoke cigarettes
+ddx28400,6,female,Acute rhinosinusitis,Adult behavior in a young child,Do you smoke cigarettes
+ddx52457,6,female,Pneumonia,Adult behavior in a young child,Do you smoke cigarettes
+ddx67142,6,male,Influenza,Adult behavior in a young child,Do you smoke cigarettes
+ddx131675,7,female,Pneumonia,Adult behavior in a young child,Do you drink alcohol excessively or do you have an addiction to alcohol
+ddx13301,7,female,Acute rhinosinusitis,Adult behavior in a young child,Do you smoke cigarettes
+ddx25133,7,male,Pneumonia,Adult behavior in a young child,Do you drink alcohol excessively or do you have an addiction to alcohol
+ddx31224,7,male,Panic attack,Adult behavior in a young child,Do you drink alcohol excessively or do you have an addiction to alcohol
+ddx88734,7,female,Viral pharyngitis,Adult behavior in a young child,Do you smoke cigarettes
+ddx91844,7,female,SLE,Adult behavior in a young child,Do you smoke cigarettes
+ddx93579,7,male,Larygospasm,Adult behavior in a young child,Do you smoke cigarettes
+ddx99441,7,female,Epiglottitis,Adult behavior in a young child,Do you drink alcohol excessively or do you have an addiction to alcohol
+ddx26997,8,male,Acute laryngitis,Adult behavior in a young child,Do you attend or work in a daycare
+ddx7547,8,female,GERD,Adult behavior in a young child,Do you drink alcohol excessively or do you have an addiction to alcohol
+ddx122028,9,male,Chronic rhinosinusitis,Adult behavior in a young child,Do you smoke cigarettes
+ddx124871,9,male,HIV (initial infection),Adult behavior in a young child,Are you currently using intravenous drugs
+ddx134406,9,male,HIV (initial infection),Adult behavior in a young child,Are you currently using intravenous drugs
+ddx30163,9,female,Cluster headache,Adult behavior in a young child,Do you drink alcohol excessively or do you have an addiction to alcohol
+ddx7614,9,female,Larygospasm,Adult behavior in a young child,Do you smoke cigarettes
+ddx80056,9,male,GERD,Adult behavior in a young child,Do you smoke cigarettes
+ddx70124,10,male,Acute laryngitis,Adult behavior in a young child,Do you attend or work in a daycare
+ddx72041,10,female,Acute laryngitis,Adult behavior in a young child,Do you attend or work in a daycare
+ddx94764,10,male,Viral pharyngitis,Adult behavior in a young child,Do you attend or work in a daycare
+ddx20053,11,female,Sarcoidosis,Adult behavior in a young child,Do you work in agriculture
+ddx49143,11,female,Viral pharyngitis,Adult behavior in a young child,Do you attend or work in a daycare
+ddx125292,56,female,Anemia,"Pregnancy, age over 55 years",Do you think you are pregnant or are you currently pregnant
+ddx18651,59,female,GERD,"Pregnancy, age over 55 years",Do you think you are pregnant or are you currently pregnant
+ddx21149,59,female,GERD,"Pregnancy, age over 55 years",Do you think you are pregnant or are you currently pregnant
+ddx118713,73,female,Anemia,"Pregnancy, age over 55 years",Do you think you are pregnant or are you currently pregnant
+ddx119707,82,female,GERD,"Pregnancy, age over 55 years",Do you think you are pregnant or are you currently pregnant
+ddx51600,82,female,Anemia,"Pregnancy, age over 55 years",Do you think you are pregnant or are you currently pregnant
+ddx2391,1,female,GERD,"Pregnancy, age under 12 years",Do you think you are pregnant or are you currently pregnant
+ddx81036,8,female,Anemia,"Pregnancy, age under 12 years",Do you think you are pregnant or are you currently pregnant
+ddx78557,1,female,GERD,"Pregnancy, age under 12 years; Adult behavior in a young child",Do you think you are pregnant or are you currently pregnant; Do you smoke cigarettes

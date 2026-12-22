@@ -21,3 +21,7 @@ Layout: notebooks/ holds one notebook per version; code/<version>/ holds that ve
 
 ## v9 (2026-12-15)
 - Post hoc, after peer review (JMIR Medical Informatics ms#114042). revision_analysis.py: reanalysis of the stored results. run_v9.py: 310 new calls per model offering "none of the listed diagnoses" and "not enough information" as separate options (results_v9.jsonl); the registered results.jsonl is unchanged.
+
+## v11 (2026-12-22)
+
+Figure 1 with 95% intervals and the tables for Multimedia Appendices 2 and 3 (`code/v11/`, `results/figures_v11/`, `results/appendix_v11/`). The verification notebook `notebooks/jev_verify_v2.ipynb` is added. No model calls and no change to any reported number. See `code/v11/CHANGES.md`.

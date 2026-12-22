@@ -79,3 +79,9 @@ The harness, analysis code and a first draft of the manuscript were written with
 ## Citation
 
 See `CITATION.cff`. Code is released under the MIT License (`LICENSE`); data files carry the licenses listed above.
+
+## Verify the reported numbers yourself
+
+Open `notebooks/jev_verify_v2.ipynb` in Google Colab (https://colab.research.google.com/github/avnish-deobhakta/jev-clinical-calibration/blob/main/notebooks/jev_verify_v2.ipynb), choose Runtime > Run all, and read the last cell. It reruns the complete analysis from the public records at a fixed commit (61117b7) and compares every line of the published summaries. No model is called and no API key is needed; it takes about 8 minutes.
+
+Figure 1 of the manuscript: `python code/v11/figure1_calibration.py results/results.jsonl.gz --outdir results/figures_v11`.
